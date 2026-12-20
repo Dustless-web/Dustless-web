@@ -304,13 +304,13 @@ function buildHeroSvg(mode) {
     <text x="36" y="46" class="mono" font-size="10.5" letter-spacing="1.5" fill="${t.muted}">01 // BENGALURU, IN · 12.97°N 77.59°E</text>
     <text x="36" y="99" class="sans" font-size="36" font-weight="600" letter-spacing="-0.8" fill="${t.ink}">Avinash Sangisetti</text>
     <text x="36" y="129" class="sans" font-size="15.5" font-weight="500" fill="${t.secondary}">AI Engineer &amp; Full Stack Developer</text>
-    <text x="36" y="157" class="sans" font-size="12.5" fill="${t.muted}">Building AI pipelines, on-device ML &amp; distributed systems.</text>
+    <text x="36" y="157" class="sans" font-size="12.5" fill="${t.muted}">Building edge AI systems, Android apps &amp; LLM tools.</text>
 
     <line x1="36" y1="181" x2="494" y2="181" stroke="${t.hairline}" stroke-width="1"/>
 
     <circle cx="42" cy="202" r="3.5" fill="none" stroke="${t.accent}" stroke-width="1.2" class="status-ring"/>
     <circle cx="42" cy="202" r="3.2" fill="${t.accent}"/>
-    <text x="55" y="205.5" class="mono" font-size="10" letter-spacing="1.1" fill="${t.secondary}">OPEN TO WORK  ·  FREELANCE '25—NOW  ·  KSIT CS '27</text>
+    <text x="55" y="205.5" class="mono" font-size="10" letter-spacing="1.1" fill="${t.secondary}">OPEN TO WORK  ·  B.E. CS '27 (KSIT)  ·  OPENAI &amp; AWS CERT</text>
 
     <g class="ascii">
       ${eye.lidSvg}
@@ -342,9 +342,9 @@ const CARDS = [
         slug: 'resq',
         index: '01 // EDGE AI',
         title: 'ResQ',
-        line1: 'Offline peer-to-peer mesh networking',
-        line2: 'for autonomous disaster triage.',
-        stack: 'Kotlin · Mesh · Edge ML',
+        line1: 'Wi-Fi Direct & BLE mesh nodes with',
+        line2: 'edge NLP triage & XGBoost routing.',
+        stack: 'Kotlin · Wi-Fi Direct · BLE · XGBoost',
         graphic: (t) => `
       <line x1="330" y1="54" x2="364" y2="79" stroke="${t.muted}" stroke-width="0.9" stroke-dasharray="2.5 2.5"/>
       <line x1="396" y1="50" x2="364" y2="79" stroke="${t.muted}" stroke-width="0.9" stroke-dasharray="2.5 2.5"/>
@@ -372,9 +372,9 @@ const CARDS = [
         slug: 'sguardian',
         index: '02 // ON-DEVICE ML',
         title: 'SGuardian',
-        line1: 'Local TensorFlow Lite fall detection',
-        line2: 'with instant GPS emergency SMS alerts.',
-        stack: 'Kotlin · TensorFlow Lite · Android',
+        line1: 'On-device SVM fall detection with',
+        line2: 'live GPS SMS & Room persistence.',
+        stack: 'Kotlin · Jetpack Compose · Room · SVM',
         graphic: (t) => `
       <style>
         @keyframes waveDraw {
@@ -402,11 +402,11 @@ const CARDS = [
     },
     {
         slug: 'basanti',
-        index: '03 // MSME AI',
+        index: '03 // ZERO-UI AI',
         title: 'Basanti',
-        line1: 'Predictive AI advisory system built',
-        line2: 'for Kirana retailers & micro-businesses.',
-        stack: 'Python · Predictive ML · Analytics',
+        line1: 'Telegram & voice inventory assistant',
+        line2: 'with LLM intent routing & FastAPI.',
+        stack: 'Python · FastAPI · LLMs · SQLite',
         graphic: (t) => `
       <style>
         @keyframes barFloat {
@@ -534,10 +534,10 @@ function buildSpecSvg(mode) {
         .join('\n  ');
 
     const cols = [
-        { head: '01 / AI & ML', l1: 'PyTorch · TensorFlow Lite', l2: 'OpenAI · Whisper · RAG · Pinecone' },
-        { head: '02 / INFRASTRUCTURE', l1: 'Go · gRPC · Docker · K8s', l2: 'Redis · Kafka · AWS · Node.js' },
-        { head: '03 / LANGUAGES', l1: 'Python · Go · TypeScript', l2: 'Kotlin · Java · C++' },
-        { head: '04 / INTERFACE', l1: 'React · Next.js · WebSockets', l2: 'HTML5 Canvas · Web Audio · SW' }
+        { head: '01 / LANGUAGES', l1: 'Python · Java · Kotlin', l2: 'JavaScript · SQL' },
+        { head: '02 / AI & ML', l1: 'Machine Learning · NLP · LLMs', l2: 'XGBoost · Scikit-learn' },
+        { head: '03 / FRAMEWORKS', l1: 'FastAPI · Flask · React', l2: 'Jetpack Compose' },
+        { head: '04 / DATA & CERTS', l1: 'SQLite · MySQL · Git · GitHub', l2: 'OpenAI Academy · AWS Skill Builder' }
     ];
 
     const colSvg = cols

@@ -20,9 +20,9 @@
 
 <p align="center">
   <a href="https://github.com/Dustless-web/ResQ"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-resq-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-resq-light.svg"><img alt="ResQ — Edge AI Mesh Networking for Disaster Triage" src="./assets/card-resq-dark.svg" width="406"></picture></a>
-  <a href="https://github.com/Dustless-web/SGuardian"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-sguardian-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-sguardian-light.svg"><img alt="SGuardian — On-Device TensorFlow Lite Fall Detection" src="./assets/card-sguardian-dark.svg" width="406"></picture></a>
+  <a href="https://github.com/Dustless-web/SGuardian"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-sguardian-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-sguardian-light.svg"><img alt="SGuardian — On-Device SVM Fall Detection & Emergency Alert System" src="./assets/card-sguardian-dark.svg" width="406"></picture></a>
   <br>
-  <a href="https://github.com/Dustless-web/Basanti"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-basanti-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-basanti-light.svg"><img alt="Basanti — Predictive AI Business Advisor for Kirana MSMEs" src="./assets/card-basanti-dark.svg" width="406"></picture></a>
+  <a href="https://github.com/Dustless-web/Basanti"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-basanti-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-basanti-light.svg"><img alt="Basanti — AI-Driven Zero-UI Inventory & Assistant" src="./assets/card-basanti-dark.svg" width="406"></picture></a>
   <a href="https://avinashs.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-portfolio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-portfolio-light.svg"><img alt="avinashs.vercel.app — Monochrome ASCII Spatial Portfolio" src="./assets/card-portfolio-dark.svg" width="406"></picture></a>
 </p>
 

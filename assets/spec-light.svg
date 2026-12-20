@@ -32,19 +32,19 @@
   <line x1="28" y1="86" x2="852" y2="86" stroke="#e1e1dd" stroke-width="1"/>
 
   
-  <text x="28" y="111" class="mono" font-size="9.5" letter-spacing="1.1" fill="#696965">01 / AI &amp; ML</text>
-  <text x="28" y="131" class="sans" font-size="11.5" font-weight="500" fill="#141413">PyTorch · TensorFlow Lite</text>
-  <text x="28" y="148" class="sans" font-size="11" fill="#454542">OpenAI · Whisper · RAG · Pinecone</text>
+  <text x="28" y="111" class="mono" font-size="9.5" letter-spacing="1.1" fill="#696965">01 / LANGUAGES</text>
+  <text x="28" y="131" class="sans" font-size="11.5" font-weight="500" fill="#141413">Python · Java · Kotlin</text>
+  <text x="28" y="148" class="sans" font-size="11" fill="#454542">JavaScript · SQL</text>
   <line x1="226" y1="100" x2="226" y2="152" stroke="#e1e1dd" stroke-width="1"/>
-  <text x="240" y="111" class="mono" font-size="9.5" letter-spacing="1.1" fill="#696965">02 / INFRASTRUCTURE</text>
-  <text x="240" y="131" class="sans" font-size="11.5" font-weight="500" fill="#141413">Go · gRPC · Docker · K8s</text>
-  <text x="240" y="148" class="sans" font-size="11" fill="#454542">Redis · Kafka · AWS · Node.js</text>
+  <text x="240" y="111" class="mono" font-size="9.5" letter-spacing="1.1" fill="#696965">02 / AI &amp; ML</text>
+  <text x="240" y="131" class="sans" font-size="11.5" font-weight="500" fill="#141413">Machine Learning · NLP · LLMs</text>
+  <text x="240" y="148" class="sans" font-size="11" fill="#454542">XGBoost · Scikit-learn</text>
   <line x1="438" y1="100" x2="438" y2="152" stroke="#e1e1dd" stroke-width="1"/>
-  <text x="452" y="111" class="mono" font-size="9.5" letter-spacing="1.1" fill="#696965">03 / LANGUAGES</text>
-  <text x="452" y="131" class="sans" font-size="11.5" font-weight="500" fill="#141413">Python · Go · TypeScript</text>
-  <text x="452" y="148" class="sans" font-size="11" fill="#454542">Kotlin · Java · C++</text>
+  <text x="452" y="111" class="mono" font-size="9.5" letter-spacing="1.1" fill="#696965">03 / FRAMEWORKS</text>
+  <text x="452" y="131" class="sans" font-size="11.5" font-weight="500" fill="#141413">FastAPI · Flask · React</text>
+  <text x="452" y="148" class="sans" font-size="11" fill="#454542">Jetpack Compose</text>
   <line x1="650" y1="100" x2="650" y2="152" stroke="#e1e1dd" stroke-width="1"/>
-  <text x="664" y="111" class="mono" font-size="9.5" letter-spacing="1.1" fill="#696965">04 / INTERFACE</text>
-  <text x="664" y="131" class="sans" font-size="11.5" font-weight="500" fill="#141413">React · Next.js · WebSockets</text>
-  <text x="664" y="148" class="sans" font-size="11" fill="#454542">HTML5 Canvas · Web Audio · SW</text>
+  <text x="664" y="111" class="mono" font-size="9.5" letter-spacing="1.1" fill="#696965">04 / DATA &amp; CERTS</text>
+  <text x="664" y="131" class="sans" font-size="11.5" font-weight="500" fill="#141413">SQLite · MySQL · Git · GitHub</text>
+  <text x="664" y="148" class="sans" font-size="11" fill="#454542">OpenAI Academy · AWS Skill Builder</text>
 </svg>
