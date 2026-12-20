@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="434" height="152" viewBox="0 0 434 152" role="img" aria-label="avinashs.vercel.app — Vanilla JS · Canvas · Web Audio · SW">
+  <style>
+    .mono { font-family: 'SFMono-Regular', 'JetBrains Mono', 'Cascadia Mono', 'Consolas', 'Liberation Mono', 'Menlo', monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+  </style>
+
+  <rect x="0.5" y="0.5" width="433" height="151" rx="6" fill="#0b0b0b" stroke="#262626" stroke-width="1"/>
+  <line x1="6" y1="1" x2="428" y2="1" stroke="#383838" stroke-width="1" opacity="0.55"/>
+
+  <text x="22" y="30" class="mono" font-size="9.5" letter-spacing="1.2" fill="#7c7c78">04 // SPATIAL WEB</text>
+  <text x="412" y="30" text-anchor="end" class="mono" font-size="11.5" fill="#aeaeaa">↗</text>
+
+  <text x="22" y="61" class="sans" font-size="19.5" font-weight="600" letter-spacing="-0.4" fill="#eeeeec">avinashs.vercel.app</text>
+  <text x="22" y="84" class="sans" font-size="12" fill="#aeaeaa">Monochrome ASCII spatial portfolio</text>
+  <text x="22" y="101" class="sans" font-size="12" fill="#aeaeaa">with live GitHub sync &amp; Web Audio.</text>
+
+  <line x1="22" y1="117" x2="294" y2="117" stroke="#1f1f1e" stroke-width="1"/>
+  <circle cx="26" cy="133" r="2.7" fill="#e85d3f"/>
+  <text x="36" y="136.5" class="mono" font-size="9.5" letter-spacing="0.4" fill="#7c7c78">Vanilla JS · Canvas · Web Audio · SW</text>
+
+  <rect x="308" y="38" width="106" height="80" rx="4" fill="#101010" stroke="#1f1f1e" stroke-width="1"/>
+  
+      <style>
+        @keyframes panCam {
+          0%, 20%   { transform: translate(0px, 0px); }
+          25%, 45%  { transform: translate(44px, 0px); }
+          50%, 70%  { transform: translate(44px, 31px); }
+          75%, 95%  { transform: translate(0px, 31px); }
+          100%      { transform: translate(0px, 0px); }
+        }
+        .cam-box { animation: panCam 7.2s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+      </style>
+      <rect x="320" y="48" width="40" height="27" rx="2" fill="none" stroke="#262626" stroke-width="1"/>
+      <rect x="364" y="48" width="40" height="27" rx="2" fill="none" stroke="#262626" stroke-width="1"/>
+      <rect x="320" y="79" width="40" height="27" rx="2" fill="none" stroke="#262626" stroke-width="1"/>
+      <rect x="364" y="79" width="40" height="27" rx="2" fill="none" stroke="#262626" stroke-width="1"/>
+
+      <text x="326" y="60" class="mono" font-size="7.5" fill="#7c7c78">01</text>
+      <text x="370" y="60" class="mono" font-size="7.5" fill="#7c7c78">02</text>
+      <text x="326" y="91" class="mono" font-size="7.5" fill="#7c7c78">03</text>
+      <text x="370" y="91" class="mono" font-size="7.5" fill="#7c7c78">04</text>
+
+      <g class="cam-box">
+        <rect x="320" y="48" width="40" height="27" rx="2" fill="rgba(232, 93, 63, 0.22)" stroke="#e85d3f" stroke-width="1.3"/>
+      </g>
+</svg>

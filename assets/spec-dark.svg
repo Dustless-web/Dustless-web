@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="172" viewBox="0 0 880 172" role="img" aria-label="Repository language distribution and engineering stack">
+  <style>
+    .mono { font-family: 'SFMono-Regular', 'JetBrains Mono', 'Cascadia Mono', 'Consolas', 'Liberation Mono', 'Menlo', monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+  </style>
+
+  <rect x="0.5" y="0.5" width="879" height="171" rx="6" fill="#0b0b0b" stroke="#262626" stroke-width="1"/>
+  <line x1="6" y1="1" x2="874" y2="1" stroke="#383838" stroke-width="1" opacity="0.55"/>
+
+  <text x="28" y="30" class="mono" font-size="9.5" letter-spacing="1.3" fill="#7c7c78">02 // REPOSITORY COMPOSITION</text>
+  <text x="852" y="30" text-anchor="end" class="mono" font-size="9.5" letter-spacing="1.1" fill="#7c7c78">19 ORIGINAL REPOS  ·  GITHUB.COM/DUSTLESS-WEB</text>
+
+  <rect x="28.0" y="44" width="235.3" height="7" rx="1.5" fill="#e85d3f"/>
+  <rect x="265.8" y="44" width="194.8" height="7" rx="1.5" fill="#eeeeec"/>
+  <rect x="463.1" y="44" width="146.1" height="7" rx="1.5" fill="#949490"/>
+  <rect x="611.7" y="44" width="97.4" height="7" rx="1.5" fill="#636360"/>
+  <rect x="711.5" y="44" width="97.4" height="7" rx="1.5" fill="#41413f"/>
+  <rect x="811.4" y="44" width="40.6" height="7" rx="1.5" fill="#2c2c2a"/>
+  <rect x="28" y="62.5" width="7" height="7" rx="1.2" fill="#e85d3f"/>
+  <text x="40" y="69.5" class="mono" font-size="10" fill="#aeaeaa">Python <tspan fill="#7c7c78">29%</tspan></text>
+  <rect x="166" y="62.5" width="7" height="7" rx="1.2" fill="#eeeeec"/>
+  <text x="178" y="69.5" class="mono" font-size="10" fill="#aeaeaa">TypeScript <tspan fill="#7c7c78">24%</tspan></text>
+  <rect x="304" y="62.5" width="7" height="7" rx="1.2" fill="#949490"/>
+  <text x="316" y="69.5" class="mono" font-size="10" fill="#aeaeaa">JavaScript <tspan fill="#7c7c78">18%</tspan></text>
+  <rect x="442" y="62.5" width="7" height="7" rx="1.2" fill="#636360"/>
+  <text x="454" y="69.5" class="mono" font-size="10" fill="#aeaeaa">Kotlin <tspan fill="#7c7c78">12%</tspan></text>
+  <rect x="580" y="62.5" width="7" height="7" rx="1.2" fill="#41413f"/>
+  <text x="592" y="69.5" class="mono" font-size="10" fill="#aeaeaa">HTML/CSS <tspan fill="#7c7c78">12%</tspan></text>
+  <rect x="718" y="62.5" width="7" height="7" rx="1.2" fill="#2c2c2a"/>
+  <text x="730" y="69.5" class="mono" font-size="10" fill="#aeaeaa">Java <tspan fill="#7c7c78">5%</tspan></text>
+
+  <line x1="28" y1="86" x2="852" y2="86" stroke="#1f1f1e" stroke-width="1"/>
+
+  
+  <text x="28" y="111" class="mono" font-size="9.5" letter-spacing="1.1" fill="#7c7c78">01 / AI &amp; ML</text>
+  <text x="28" y="131" class="sans" font-size="11.5" font-weight="500" fill="#eeeeec">PyTorch · TensorFlow Lite</text>
+  <text x="28" y="148" class="sans" font-size="11" fill="#aeaeaa">OpenAI · Whisper · RAG · Pinecone</text>
+  <line x1="226" y1="100" x2="226" y2="152" stroke="#1f1f1e" stroke-width="1"/>
+  <text x="240" y="111" class="mono" font-size="9.5" letter-spacing="1.1" fill="#7c7c78">02 / INFRASTRUCTURE</text>
+  <text x="240" y="131" class="sans" font-size="11.5" font-weight="500" fill="#eeeeec">Go · gRPC · Docker · K8s</text>
+  <text x="240" y="148" class="sans" font-size="11" fill="#aeaeaa">Redis · Kafka · AWS · Node.js</text>
+  <line x1="438" y1="100" x2="438" y2="152" stroke="#1f1f1e" stroke-width="1"/>
+  <text x="452" y="111" class="mono" font-size="9.5" letter-spacing="1.1" fill="#7c7c78">03 / LANGUAGES</text>
+  <text x="452" y="131" class="sans" font-size="11.5" font-weight="500" fill="#eeeeec">Python · Go · TypeScript</text>
+  <text x="452" y="148" class="sans" font-size="11" fill="#aeaeaa">Kotlin · Java · C++</text>
+  <line x1="650" y1="100" x2="650" y2="152" stroke="#1f1f1e" stroke-width="1"/>
+  <text x="664" y="111" class="mono" font-size="9.5" letter-spacing="1.1" fill="#7c7c78">04 / INTERFACE</text>
+  <text x="664" y="131" class="sans" font-size="11.5" font-weight="500" fill="#eeeeec">React · Next.js · WebSockets</text>
+  <text x="664" y="148" class="sans" font-size="11" fill="#aeaeaa">HTML5 Canvas · Web Audio · SW</text>
+</svg>

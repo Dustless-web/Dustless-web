@@ -1,36 +1,46 @@
-```text
-┌────────────────────────────────────────────┐
-│ AVINASH SANGISETTI                         │
-│ AI Engineer & Full Stack Developer         │
-│ Bengaluru, IN · avinashs.vercel.app        │
-└────────────────────────────────────────────┘
-```
+<p align="center">
+  <a href="https://avinashs.vercel.app">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+      <img alt="Avinash Sangisetti — AI Engineer & Full Stack Developer" src="./assets/hero-dark.svg" width="820">
+    </picture>
+  </a>
+</p>
 
-[Portfolio](https://avinashs.vercel.app) · [LinkedIn](https://linkedin.com/in/avinashsangisetti) · [Resume](https://avinashs.vercel.app/resume.pdf) · [Email](mailto:avinashsangisetti@gmail.com)
+<p align="center">
+  <a href="https://avinashs.vercel.app"><strong>avinashs.vercel.app ↗</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://linkedin.com/in/avinashsangisetti">LinkedIn ↗</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://avinashs.vercel.app/resume.pdf">Resume ↗</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="mailto:avinashsangisetti@gmail.com">avinashsangisetti@gmail.com</a>
+</p>
 
----
+<p align="center">
+  <a href="https://github.com/Dustless-web/ResQ"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-resq-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-resq-light.svg"><img alt="ResQ — Edge AI Mesh Networking for Disaster Triage" src="./assets/card-resq-dark.svg" width="406"></picture></a>
+  <a href="https://github.com/Dustless-web/SGuardian"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-sguardian-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-sguardian-light.svg"><img alt="SGuardian — On-Device TensorFlow Lite Fall Detection" src="./assets/card-sguardian-dark.svg" width="406"></picture></a>
+  <br>
+  <a href="https://github.com/Dustless-web/Basanti"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-basanti-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-basanti-light.svg"><img alt="Basanti — Predictive AI Business Advisor for Kirana MSMEs" src="./assets/card-basanti-dark.svg" width="406"></picture></a>
+  <a href="https://avinashs.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-portfolio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-portfolio-light.svg"><img alt="avinashs.vercel.app — Monochrome ASCII Spatial Portfolio" src="./assets/card-portfolio-dark.svg" width="406"></picture></a>
+</p>
 
-Building AI pipelines, on-device ML applications, and distributed systems.
-Freelance AI & Full Stack Engineer (`2025—Now`) · B.E. Computer Science, KS Institute of Technology (`2023—2027`).
+<p align="center">
+  <sub>
+    Also built:
+    <a href="https://github.com/Dustless-web/WeatherWise">WeatherWise</a> ·
+    <a href="https://github.com/Dustless-web/smart_triage">Smart Triage</a> (<a href="https://smart-triage-psi.vercel.app">live ↗</a>) ·
+    <a href="https://github.com/Dustless-web/FemGuard">FemGuard</a> ·
+    <a href="https://github.com/Dustless-web/sentient-x-engine">Sentient-X</a> —
+    <a href="https://github.com/Dustless-web?tab=repositories">all repositories ↗</a>
+  </sub>
+</p>
 
-### Selected Work
-
-| Project | Stack | Overview |
-| :--- | :--- | :--- |
-| [**ResQ**](https://github.com/Dustless-web/ResQ) | `Kotlin` | Edge AI mesh networking for offline disaster triage |
-| [**SGuardian**](https://github.com/Dustless-web/SGuardian) | `Kotlin · TFLite` | On-device fall detection app with automatic location SMS alerts |
-| [**Basanti**](https://github.com/Dustless-web/Basanti) | `Python · ML` | AI advisory system for Kirana stores and MSMEs |
-| [**WeatherWise**](https://github.com/Dustless-web/WeatherWise) | `Python` | Weather-driven lifestyle advisory engine |
-| [**Smart Triage**](https://github.com/Dustless-web/smart_triage) | `Python` | ML-based patient prioritization ([demo](https://smart-triage-psi.vercel.app)) |
-| [**Portfolio**](https://github.com/Dustless-web/my_portfolio) | `JS · HTML/CSS` | Monochrome ASCII spatial portfolio with live GitHub sync ([live](https://avinashs.vercel.app)) |
-
-### Stack
-
-- **AI / ML** — PyTorch, TensorFlow Lite, OpenAI API, Whisper, Pinecone, RAG
-- **Backend & Infra** — Go, gRPC, Node.js, Docker, Kubernetes, Redis, Kafka, AWS
-- **Languages** — Python, Go, TypeScript, Kotlin, Java, C++
-- **Web** — React, Next.js, WebSockets, HTML/CSS
-
----
-
-Open to engineering roles and collaborations — [avinashsangisetti@gmail.com](mailto:avinashsangisetti@gmail.com)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/spec-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/spec-light.svg">
+    <img alt="Repository composition and engineering stack" src="./assets/spec-dark.svg" width="820">
+  </picture>
+</p>

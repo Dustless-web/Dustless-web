@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="434" height="152" viewBox="0 0 434 152" role="img" aria-label="ResQ — Kotlin · Mesh · Edge ML">
+  <style>
+    .mono { font-family: 'SFMono-Regular', 'JetBrains Mono', 'Cascadia Mono', 'Consolas', 'Liberation Mono', 'Menlo', monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+  </style>
+
+  <rect x="0.5" y="0.5" width="433" height="151" rx="6" fill="#0b0b0b" stroke="#262626" stroke-width="1"/>
+  <line x1="6" y1="1" x2="428" y2="1" stroke="#383838" stroke-width="1" opacity="0.55"/>
+
+  <text x="22" y="30" class="mono" font-size="9.5" letter-spacing="1.2" fill="#7c7c78">01 // EDGE AI</text>
+  <text x="412" y="30" text-anchor="end" class="mono" font-size="11.5" fill="#aeaeaa">↗</text>
+
+  <text x="22" y="61" class="sans" font-size="19.5" font-weight="600" letter-spacing="-0.4" fill="#eeeeec">ResQ</text>
+  <text x="22" y="84" class="sans" font-size="12" fill="#aeaeaa">Offline peer-to-peer mesh networking</text>
+  <text x="22" y="101" class="sans" font-size="12" fill="#aeaeaa">for autonomous disaster triage.</text>
+
+  <line x1="22" y1="117" x2="294" y2="117" stroke="#1f1f1e" stroke-width="1"/>
+  <circle cx="26" cy="133" r="2.7" fill="#e85d3f"/>
+  <text x="36" y="136.5" class="mono" font-size="9.5" letter-spacing="0.4" fill="#7c7c78">Kotlin · Mesh · Edge ML</text>
+
+  <rect x="308" y="38" width="106" height="80" rx="4" fill="#101010" stroke="#1f1f1e" stroke-width="1"/>
+  
+      <line x1="330" y1="54" x2="364" y2="79" stroke="#7c7c78" stroke-width="0.9" stroke-dasharray="2.5 2.5"/>
+      <line x1="396" y1="50" x2="364" y2="79" stroke="#7c7c78" stroke-width="0.9" stroke-dasharray="2.5 2.5"/>
+      <line x1="326" y1="106" x2="364" y2="79" stroke="#7c7c78" stroke-width="0.9" stroke-dasharray="2.5 2.5"/>
+      <line x1="398" y1="108" x2="364" y2="79" stroke="#7c7c78" stroke-width="0.9" stroke-dasharray="2.5 2.5"/>
+      <line x1="330" y1="54" x2="396" y2="50" stroke="#1f1f1e" stroke-width="0.8"/>
+      <line x1="326" y1="106" x2="398" y2="108" stroke="#1f1f1e" stroke-width="0.8"/>
+
+      <circle cx="330" cy="54" r="3.2" fill="#0b0b0b" stroke="#eeeeec" stroke-width="1.2"/>
+      <circle cx="396" cy="50" r="3.2" fill="#0b0b0b" stroke="#eeeeec" stroke-width="1.2"/>
+      <circle cx="326" cy="106" r="3.2" fill="#0b0b0b" stroke="#eeeeec" stroke-width="1.2"/>
+      <circle cx="398" cy="108" r="3.2" fill="#0b0b0b" stroke="#eeeeec" stroke-width="1.2"/>
+
+      <circle cx="364" cy="79" r="5" fill="#0b0b0b" stroke="#e85d3f" stroke-width="1.4"/>
+      <circle cx="364" cy="79" r="2" fill="#e85d3f"/>
+
+      <circle r="2.2" fill="#e85d3f">
+        <animateMotion dur="3.4s" repeatCount="indefinite" path="M330,54 L364,79 L398,108 L364,79 Z"/>
+      </circle>
+      <circle r="1.9" fill="#eeeeec">
+        <animateMotion dur="4.2s" repeatCount="indefinite" path="M396,50 L364,79 L326,106 L364,79 Z"/>
+      </circle>
+</svg>
